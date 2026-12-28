@@ -56,6 +56,7 @@ description: Use when starting work in an unfamiliar repository, when the task a
 ## Repo Map
 
 - `.github` (automation; automation and CI configuration; high confidence)
+- `docs` (docs; documentation area; high confidence)
 - `public` (assets; public assets or static files; high confidence)
 - `src` (source; conventional source directory; high confidence)
 
@@ -76,7 +77,7 @@ description: Use when starting work in an unfamiliar repository, when the task a
 
 ## Freshness
 
-- Source digest: `1ce119c03a2a2b96352847874f6c5870775ec1b888417e01012a1f79267b63ba`
-- Tracked source files: `39`
+- Source digest: `a1eb6d1be5b6dd9c287e618d0a31bb99424d2d62899a520a8f2ebbff67ace215`
+- Tracked source files: `72`
 - Overrides applied: `False`
 - Sections generated: `repo, workspaces, primary_workspace, commands, areas, entrypoints, caution_zones, generated_paths, dangerous_paths, navigation_recipes, summon, freshness`
